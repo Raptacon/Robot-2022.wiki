@@ -1,29 +1,28 @@
 1/22 Standups:
 
 Caiden:
+Last time:
+GoToDist finished
+Helped
+This time:
+Start Speed Section Component
+
 - Speed Section
 - general help
 
 HallwayAuto:
-- Abigail
+Last time:
+GoToDist integrated
+Got through 2 TTA turns
+
+This time:
+Last turn + drive backwards
 - Logan
 - Ian
 - Lincoln
 
-1/21 Standups:
-
-Caiden:
-- GoToDist rewrite
-- general help
-
 Abigail:
-- HallwayAuto
-
-Lincoln:
-- HallwayAuto
-
-Ian:
-- HallwayAuto
+- Vision
 
 Logan:
 - HallwayAuto
