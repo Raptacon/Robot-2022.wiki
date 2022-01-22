@@ -19,9 +19,8 @@ This time:
 Last turn + drive backwards
 - Logan
 - Ian
-- Lincoln
 
-Abigail:
+Abigail + Lincoln:
 - Vision
 
 Logan:
