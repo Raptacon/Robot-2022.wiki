@@ -1,3 +1,15 @@
+1/22 Standups:
+
+Caiden:
+- Speed Section
+- general help
+
+HallwayAuto:
+- Abigail
+- Logan
+- Ian
+- Lincoln
+
 1/21 Standups:
 
 Caiden:
@@ -22,4 +34,3 @@ Jack:
 
 Sai:
 - HallwayAuto
-
