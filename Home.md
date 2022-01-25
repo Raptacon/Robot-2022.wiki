@@ -1,3 +1,52 @@
+1/24 Standups:
+
+Caiden:
+Last time:
+- Speed Sections
+This time:
+- Speed Sections
+- driveTrain abstraction
+- general help
+
+Amanuel:
+This time:
+- Learn builtin/defined functions
+- loops
+
+Leif:
+Last time:
+- Finished AutoAlign
+- Helped
+This time:
+- Camera
+
+Lincoln:
+Last time:
+- HallwayAutonomous
+- ~camera
+This time:
+- Camera
+
+Chris:
+Last time:
+- templates + git
+- Camera training
+This time:
+- Teach camera training
+
+Jack:
+Last time:
+- Finalize tta rewrite
+- Smoke test
+This time:
+- Smoke test
+
+Ian:
+Last time:
+- HallwayAuto
+This time:
+- Teapot Config
+
 1/22 Standups:
 
 Caiden:
