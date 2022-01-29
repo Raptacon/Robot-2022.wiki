@@ -1,3 +1,47 @@
+1/28 Standups:
+Caiden:
+Last time:
+- A bunch of stuff
+- google photos
+This time:
+- wrong ball outtake
+
+Leif:
+Last time:
+- AI + GUI
+- Wrong ball
+This time:
+- GUI
+
+Lincoln:
+Last time:
+- Leif
+This time:
+- Leif
+
+Amanuel:
+Last time:
+- finished udemy course
+- practice
+This time:
+- practice + find more content
+
+Ian:
+Last time:
+- Joystick
+This time:
+- Joystick
+
+Logan:
+Last time:
+- HallwayAutonomous
+This time:
+- Joystick
+
+Jack:
+This time:
+- 2022 modules
+
 1/24 Standups:
 
 Caiden:
